@@ -1,0 +1,6305 @@
+{
+  "meta": {
+    "source": "TEXTO_MADRE_DELTA_v5 + lexico_superpuesto",
+    "formsCount": 317,
+    "ambiguousCount": 8
+  },
+  "cerradas": {
+    "PRON": [
+      "yo",
+      "tú",
+      "él",
+      "ella",
+      "usted"
+    ],
+    "PREP": [
+      "a",
+      "de",
+      "en",
+      "con",
+      "sin",
+      "por",
+      "para",
+      "hacia",
+      "desde",
+      "sobre",
+      "entre",
+      "contra",
+      "tras"
+    ],
+    "CONJ": [
+      "y",
+      "pero",
+      "que",
+      "si",
+      "porque"
+    ],
+    "INT": [
+      "qué",
+      "quién",
+      "cómo",
+      "dónde",
+      "cuándo"
+    ],
+    "COP": [
+      "es",
+      "soy",
+      "estoy",
+      "está",
+      "eres",
+      "estás"
+    ]
+  },
+  "pers": {
+    "soy": "1sg",
+    "estoy": "1sg",
+    "eres": "2sg",
+    "estás": "2sg",
+    "es": "3sg",
+    "está": "3sg"
+  },
+  "pronPers": {
+    "yo": "1sg",
+    "tú": "2sg",
+    "él": "3sg",
+    "ella": "3sg",
+    "usted": "3sg"
+  },
+  "firmaCat": {
+    "ART": "Ξ{S}",
+    "PRON": "Ξ{R}",
+    "POS": "Ξ{R M}",
+    "DEM": "Ξ{F}",
+    "INT": "Ξ{T Ω}",
+    "PREP": "Ξ{∇}",
+    "CONJ": "Ξ{R T}",
+    "COP": "Ξ{Ξ}",
+    "PUNCT": "Ξ"
+  },
+  "lexicon": {
+    "el": [
+      {
+        "base": "el",
+        "cat": "ART",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{S}",
+            "Rosetta: ART"
+          ]
+        ]
+      }
+    ],
+    "un": [
+      {
+        "base": "un",
+        "cat": "ART",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{S}",
+            "Rosetta: ART"
+          ]
+        ]
+      }
+    ],
+    "la": [
+      {
+        "base": "la",
+        "cat": "ART",
+        "gen": "f",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{S}",
+            "Rosetta: ART"
+          ]
+        ]
+      }
+    ],
+    "una": [
+      {
+        "base": "una",
+        "cat": "ART",
+        "gen": "f",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{S}",
+            "Rosetta: ART"
+          ]
+        ]
+      }
+    ],
+    "los": [
+      {
+        "base": "los",
+        "cat": "ART",
+        "gen": "m",
+        "num": "pl",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{S}",
+            "Rosetta: ART"
+          ]
+        ]
+      }
+    ],
+    "unos": [
+      {
+        "base": "unos",
+        "cat": "ART",
+        "gen": "m",
+        "num": "pl",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{S}",
+            "Rosetta: ART"
+          ]
+        ]
+      }
+    ],
+    "las": [
+      {
+        "base": "las",
+        "cat": "ART",
+        "gen": "f",
+        "num": "pl",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{S}",
+            "Rosetta: ART"
+          ]
+        ]
+      }
+    ],
+    "unas": [
+      {
+        "base": "unas",
+        "cat": "ART",
+        "gen": "f",
+        "num": "pl",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{S}",
+            "Rosetta: ART"
+          ]
+        ]
+      }
+    ],
+    "este": [
+      {
+        "base": "este",
+        "cat": "DEM",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{F}",
+            "Rosetta: DEM"
+          ]
+        ]
+      }
+    ],
+    "ese": [
+      {
+        "base": "ese",
+        "cat": "DEM",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{F}",
+            "Rosetta: DEM"
+          ]
+        ]
+      }
+    ],
+    "esta": [
+      {
+        "base": "esta",
+        "cat": "DEM",
+        "gen": "f",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{F}",
+            "Rosetta: DEM"
+          ]
+        ]
+      }
+    ],
+    "esa": [
+      {
+        "base": "esa",
+        "cat": "DEM",
+        "gen": "f",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{F}",
+            "Rosetta: DEM"
+          ]
+        ]
+      }
+    ],
+    "estos": [
+      {
+        "base": "estos",
+        "cat": "DEM",
+        "gen": "m",
+        "num": "pl",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{F}",
+            "Rosetta: DEM"
+          ]
+        ]
+      }
+    ],
+    "esos": [
+      {
+        "base": "esos",
+        "cat": "DEM",
+        "gen": "m",
+        "num": "pl",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{F}",
+            "Rosetta: DEM"
+          ]
+        ]
+      }
+    ],
+    "estas": [
+      {
+        "base": "estas",
+        "cat": "DEM",
+        "gen": "f",
+        "num": "pl",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{F}",
+            "Rosetta: DEM"
+          ]
+        ]
+      }
+    ],
+    "esas": [
+      {
+        "base": "esas",
+        "cat": "DEM",
+        "gen": "f",
+        "num": "pl",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{F}",
+            "Rosetta: DEM"
+          ]
+        ]
+      }
+    ],
+    "niño": [
+      {
+        "base": "niño",
+        "cat": "N",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "amigo": [
+      {
+        "base": "amigo",
+        "cat": "N",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "gato": [
+      {
+        "base": "gato",
+        "cat": "N",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "perro": [
+      {
+        "base": "perro",
+        "cat": "N",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "casa": [
+      {
+        "base": "casa",
+        "cat": "N",
+        "gen": "f",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "mesa": [
+      {
+        "base": "mesa",
+        "cat": "N",
+        "gen": "f",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "flor": [
+      {
+        "base": "flor",
+        "cat": "N",
+        "gen": "f",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "ciudad": [
+      {
+        "base": "ciudad",
+        "cat": "N",
+        "gen": "f",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "manzana": [
+      {
+        "base": "manzana",
+        "cat": "N",
+        "gen": "f",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "agua": [
+      {
+        "base": "agua",
+        "cat": "N",
+        "gen": "f",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "palabra": [
+      {
+        "base": "palabra",
+        "cat": "N",
+        "gen": "f",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "voz": [
+      {
+        "base": "voz",
+        "cat": "N",
+        "gen": "f",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "luz": [
+      {
+        "base": "luz",
+        "cat": "N",
+        "gen": "f",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "libro": [
+      {
+        "base": "libro",
+        "cat": "N",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "pan": [
+      {
+        "base": "pan",
+        "cat": "N",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "día": [
+      {
+        "base": "día",
+        "cat": "N",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "camino": [
+      {
+        "base": "camino",
+        "cat": "N",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      },
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "mundo": [
+      {
+        "base": "mundo",
+        "cat": "N",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "silencio": [
+      {
+        "base": "silencio",
+        "cat": "N",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "río": [
+      {
+        "base": "río",
+        "cat": "N",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "pequeño": [
+      {
+        "base": "pequeño",
+        "cat": "ADJ",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "nuevo": [
+      {
+        "base": "nuevo",
+        "cat": "ADJ",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "rápido": [
+      {
+        "base": "rápido",
+        "cat": "ADJ",
+        "gen": "m",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "grande": [
+      {
+        "base": "grande",
+        "cat": "ADJ",
+        "gen": "*",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "feliz": [
+      {
+        "base": "feliz",
+        "cat": "ADJ",
+        "gen": "*",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "triste": [
+      {
+        "base": "triste",
+        "cat": "ADJ",
+        "gen": "*",
+        "num": "sg",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "hablar": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "inf",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "cantar": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "inf",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "mirar": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "inf",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "caminar": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "inf",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "comer": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "inf",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "beber": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "inf",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "aprender": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "inf",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "vivir": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "inf",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "escribir": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "inf",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "partir": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "inf",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "bien": [
+      {
+        "base": "bien",
+        "cat": "ADV",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "mal": [
+      {
+        "base": "mal",
+        "cat": "ADV",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "siempre": [
+      {
+        "base": "siempre",
+        "cat": "ADV",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "nunca": [
+      {
+        "base": "nunca",
+        "cat": "ADV",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "no": [
+      {
+        "base": "no",
+        "cat": "NEG",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": []
+      }
+    ],
+    "buenos": [
+      {
+        "base": "buenos",
+        "cat": "ADJ",
+        "gen": "m",
+        "num": "pl",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "buenas": [
+      {
+        "base": "buenas",
+        "cat": "ADJ",
+        "gen": "f",
+        "num": "pl",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "tardes": [
+      {
+        "base": "tardes",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "puedo": [
+      {
+        "base": "puedo",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "inf",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "quiero": [
+      {
+        "base": "quiero",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "inf",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "mi": [
+      {
+        "base": "mi",
+        "cat": "POS",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{R M}",
+            "Rosetta: POS"
+          ]
+        ]
+      }
+    ],
+    "tu": [
+      {
+        "base": "tu",
+        "cat": "POS",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{R M}",
+            "Rosetta: POS"
+          ]
+        ]
+      }
+    ],
+    "su": [
+      {
+        "base": "su",
+        "cat": "POS",
+        "gen": "*",
+        "num": "*",
+        "via": "léxico",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "Ξ{R M}",
+            "Rosetta: POS"
+          ]
+        ]
+      }
+    ],
+    "yo": [
+      {
+        "base": "yo",
+        "cat": "PRON",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{R}",
+            "Rosetta: PRON"
+          ]
+        ]
+      }
+    ],
+    "tú": [
+      {
+        "base": "tú",
+        "cat": "PRON",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{R}",
+            "Rosetta: PRON"
+          ]
+        ]
+      }
+    ],
+    "él": [
+      {
+        "base": "él",
+        "cat": "PRON",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{R}",
+            "Rosetta: PRON"
+          ]
+        ]
+      }
+    ],
+    "ella": [
+      {
+        "base": "ella",
+        "cat": "PRON",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{R}",
+            "Rosetta: PRON"
+          ]
+        ]
+      }
+    ],
+    "usted": [
+      {
+        "base": "usted",
+        "cat": "PRON",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{R}",
+            "Rosetta: PRON"
+          ]
+        ]
+      }
+    ],
+    "a": [
+      {
+        "base": "a",
+        "cat": "PREP",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{∇}",
+            "Rosetta: PREP"
+          ]
+        ]
+      }
+    ],
+    "de": [
+      {
+        "base": "de",
+        "cat": "PREP",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{∇}",
+            "Rosetta: PREP"
+          ]
+        ]
+      }
+    ],
+    "en": [
+      {
+        "base": "en",
+        "cat": "PREP",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{∇}",
+            "Rosetta: PREP"
+          ]
+        ]
+      }
+    ],
+    "con": [
+      {
+        "base": "con",
+        "cat": "PREP",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{∇}",
+            "Rosetta: PREP"
+          ]
+        ]
+      }
+    ],
+    "sin": [
+      {
+        "base": "sin",
+        "cat": "PREP",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{∇}",
+            "Rosetta: PREP"
+          ]
+        ]
+      }
+    ],
+    "por": [
+      {
+        "base": "por",
+        "cat": "PREP",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{∇}",
+            "Rosetta: PREP"
+          ]
+        ]
+      }
+    ],
+    "para": [
+      {
+        "base": "para",
+        "cat": "PREP",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{∇}",
+            "Rosetta: PREP"
+          ]
+        ]
+      }
+    ],
+    "hacia": [
+      {
+        "base": "hacia",
+        "cat": "PREP",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{∇}",
+            "Rosetta: PREP"
+          ]
+        ]
+      }
+    ],
+    "desde": [
+      {
+        "base": "desde",
+        "cat": "PREP",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{∇}",
+            "Rosetta: PREP"
+          ]
+        ]
+      }
+    ],
+    "sobre": [
+      {
+        "base": "sobre",
+        "cat": "PREP",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{∇}",
+            "Rosetta: PREP"
+          ]
+        ]
+      }
+    ],
+    "entre": [
+      {
+        "base": "entre",
+        "cat": "PREP",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{∇}",
+            "Rosetta: PREP"
+          ]
+        ]
+      }
+    ],
+    "contra": [
+      {
+        "base": "contra",
+        "cat": "PREP",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{∇}",
+            "Rosetta: PREP"
+          ]
+        ]
+      }
+    ],
+    "tras": [
+      {
+        "base": "tras",
+        "cat": "PREP",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{∇}",
+            "Rosetta: PREP"
+          ]
+        ]
+      }
+    ],
+    "y": [
+      {
+        "base": "y",
+        "cat": "CONJ",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{R T}",
+            "Rosetta: CONJ"
+          ]
+        ]
+      }
+    ],
+    "pero": [
+      {
+        "base": "pero",
+        "cat": "CONJ",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{R T}",
+            "Rosetta: CONJ"
+          ]
+        ]
+      }
+    ],
+    "que": [
+      {
+        "base": "que",
+        "cat": "CONJ",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{R T}",
+            "Rosetta: CONJ"
+          ]
+        ]
+      }
+    ],
+    "si": [
+      {
+        "base": "si",
+        "cat": "CONJ",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{R T}",
+            "Rosetta: CONJ"
+          ]
+        ]
+      }
+    ],
+    "porque": [
+      {
+        "base": "porque",
+        "cat": "CONJ",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{R T}",
+            "Rosetta: CONJ"
+          ]
+        ]
+      }
+    ],
+    "qué": [
+      {
+        "base": "qué",
+        "cat": "INT",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{T Ω}",
+            "Rosetta: INT"
+          ]
+        ]
+      }
+    ],
+    "quién": [
+      {
+        "base": "quién",
+        "cat": "INT",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{T Ω}",
+            "Rosetta: INT"
+          ]
+        ]
+      }
+    ],
+    "cómo": [
+      {
+        "base": "cómo",
+        "cat": "INT",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{T Ω}",
+            "Rosetta: INT"
+          ]
+        ]
+      }
+    ],
+    "dónde": [
+      {
+        "base": "dónde",
+        "cat": "INT",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{T Ω}",
+            "Rosetta: INT"
+          ]
+        ]
+      }
+    ],
+    "cuándo": [
+      {
+        "base": "cuándo",
+        "cat": "INT",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "",
+        "cop": false,
+        "pers": "",
+        "firmas": [
+          [
+            "Ξ{T Ω}",
+            "Rosetta: INT"
+          ]
+        ]
+      }
+    ],
+    "es": [
+      {
+        "base": "es",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "3sg",
+        "cop": true,
+        "pers": "3sg",
+        "firmas": [
+          [
+            "Ξ{Ξ}",
+            "Rosetta: cópula"
+          ]
+        ]
+      }
+    ],
+    "soy": [
+      {
+        "base": "soy",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "1sg",
+        "cop": true,
+        "pers": "1sg",
+        "firmas": [
+          [
+            "Ξ{Ξ}",
+            "Rosetta: cópula"
+          ]
+        ]
+      }
+    ],
+    "estoy": [
+      {
+        "base": "estoy",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "1sg",
+        "cop": true,
+        "pers": "1sg",
+        "firmas": [
+          [
+            "Ξ{Ξ}",
+            "Rosetta: cópula"
+          ]
+        ]
+      }
+    ],
+    "está": [
+      {
+        "base": "está",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "3sg",
+        "cop": true,
+        "pers": "3sg",
+        "firmas": [
+          [
+            "Ξ{Ξ}",
+            "Rosetta: cópula"
+          ]
+        ]
+      }
+    ],
+    "eres": [
+      {
+        "base": "eres",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "2sg",
+        "cop": true,
+        "pers": "2sg",
+        "firmas": [
+          [
+            "Ξ{Ξ}",
+            "Rosetta: cópula"
+          ]
+        ]
+      }
+    ],
+    "estás": [
+      {
+        "base": "estás",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "cerrada(HTML)",
+        "efecto": "-",
+        "rasgo": "2sg",
+        "cop": true,
+        "pers": "2sg",
+        "firmas": [
+          [
+            "Ξ{Ξ}",
+            "Rosetta: cópula"
+          ]
+        ]
+      }
+    ],
+    "niña": [
+      {
+        "base": "niño",
+        "cat": "N",
+        "gen": "f",
+        "num": "sg",
+        "via": "MORF fx",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "amiga": [
+      {
+        "base": "amigo",
+        "cat": "N",
+        "gen": "f",
+        "num": "sg",
+        "via": "MORF fx",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "gata": [
+      {
+        "base": "gato",
+        "cat": "N",
+        "gen": "f",
+        "num": "sg",
+        "via": "MORF fx",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "perra": [
+      {
+        "base": "perro",
+        "cat": "N",
+        "gen": "f",
+        "num": "sg",
+        "via": "MORF fx",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "pequeña": [
+      {
+        "base": "pequeño",
+        "cat": "ADJ",
+        "gen": "f",
+        "num": "sg",
+        "via": "MORF fx",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "nueva": [
+      {
+        "base": "nuevo",
+        "cat": "ADJ",
+        "gen": "f",
+        "num": "sg",
+        "via": "MORF fx",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "rápida": [
+      {
+        "base": "rápido",
+        "cat": "ADJ",
+        "gen": "f",
+        "num": "sg",
+        "via": "MORF fx",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "niños": [
+      {
+        "base": "niño",
+        "cat": "N",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "amigos": [
+      {
+        "base": "amigo",
+        "cat": "N",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "gatos": [
+      {
+        "base": "gato",
+        "cat": "N",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "perros": [
+      {
+        "base": "perro",
+        "cat": "N",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "casas": [
+      {
+        "base": "casa",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "mesas": [
+      {
+        "base": "mesa",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "flores": [
+      {
+        "base": "flor",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "ciudades": [
+      {
+        "base": "ciudad",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "manzanas": [
+      {
+        "base": "manzana",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "aguas": [
+      {
+        "base": "agua",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "palabras": [
+      {
+        "base": "palabra",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "voces": [
+      {
+        "base": "voz",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "luces": [
+      {
+        "base": "luz",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "libros": [
+      {
+        "base": "libro",
+        "cat": "N",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "panes": [
+      {
+        "base": "pan",
+        "cat": "N",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "días": [
+      {
+        "base": "día",
+        "cat": "N",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "caminos": [
+      {
+        "base": "camino",
+        "cat": "N",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "mundos": [
+      {
+        "base": "mundo",
+        "cat": "N",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "silencios": [
+      {
+        "base": "silencio",
+        "cat": "N",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "ríos": [
+      {
+        "base": "río",
+        "cat": "N",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "pequeños": [
+      {
+        "base": "pequeño",
+        "cat": "ADJ",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "nuevos": [
+      {
+        "base": "nuevo",
+        "cat": "ADJ",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "rápidos": [
+      {
+        "base": "rápido",
+        "cat": "ADJ",
+        "gen": "m",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "grandes": [
+      {
+        "base": "grande",
+        "cat": "ADJ",
+        "gen": "*",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "felices": [
+      {
+        "base": "feliz",
+        "cat": "ADJ",
+        "gen": "*",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "tristes": [
+      {
+        "base": "triste",
+        "cat": "ADJ",
+        "gen": "*",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "niñas": [
+      {
+        "base": "niño",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "amigas": [
+      {
+        "base": "amigo",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "gatas": [
+      {
+        "base": "gato",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "perras": [
+      {
+        "base": "perro",
+        "cat": "N",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "pequeñas": [
+      {
+        "base": "pequeño",
+        "cat": "ADJ",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "nuevas": [
+      {
+        "base": "nuevo",
+        "cat": "ADJ",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "rápidas": [
+      {
+        "base": "rápido",
+        "cat": "ADJ",
+        "gen": "f",
+        "num": "pl",
+        "via": "MORF pl",
+        "efecto": "-",
+        "rasgo": "",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "grandemente": [
+      {
+        "base": "grande",
+        "cat": "ADV",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF ADJ>ADV",
+        "efecto": "A F",
+        "rasgo": "modo",
+        "firmas": [
+          [
+            "Ξ{A F}",
+            "MORF: -mente"
+          ]
+        ]
+      }
+    ],
+    "felizmente": [
+      {
+        "base": "feliz",
+        "cat": "ADV",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF ADJ>ADV",
+        "efecto": "A F",
+        "rasgo": "modo",
+        "firmas": [
+          [
+            "Ξ{A F}",
+            "MORF: -mente"
+          ]
+        ]
+      }
+    ],
+    "tristemente": [
+      {
+        "base": "triste",
+        "cat": "ADV",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF ADJ>ADV",
+        "efecto": "A F",
+        "rasgo": "modo",
+        "firmas": [
+          [
+            "Ξ{A F}",
+            "MORF: -mente"
+          ]
+        ]
+      }
+    ],
+    "pequeñamente": [
+      {
+        "base": "pequeño",
+        "cat": "ADV",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF ADJ>ADV",
+        "efecto": "A F",
+        "rasgo": "modo",
+        "firmas": [
+          [
+            "Ξ{A F}",
+            "MORF: -mente"
+          ]
+        ]
+      }
+    ],
+    "nuevamente": [
+      {
+        "base": "nuevo",
+        "cat": "ADV",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF ADJ>ADV",
+        "efecto": "A F",
+        "rasgo": "modo",
+        "firmas": [
+          [
+            "Ξ{A F}",
+            "MORF: -mente"
+          ]
+        ]
+      }
+    ],
+    "rápidamente": [
+      {
+        "base": "rápido",
+        "cat": "ADV",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF ADJ>ADV",
+        "efecto": "A F",
+        "rasgo": "modo",
+        "firmas": [
+          [
+            "Ξ{A F}",
+            "MORF: -mente"
+          ]
+        ]
+      }
+    ],
+    "hablo": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "hablas": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 2sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "habla": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "hablamos": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      },
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "hablan": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "hablé": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "hablaste": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 2sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "habló": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "hablaron": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "hablando": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "A",
+        "rasgo": "ger",
+        "firmas": [
+          [
+            "+A",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "hablado": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "part",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "hablaré": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "hablarás": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 2sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "hablará": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "hablaremos": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "hablarán": [
+      {
+        "base": "hablar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "canto": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "cantas": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 2sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "canta": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "cantamos": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      },
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "cantan": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "canté": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "cantaste": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 2sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "cantó": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "cantaron": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "cantando": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "A",
+        "rasgo": "ger",
+        "firmas": [
+          [
+            "+A",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "cantado": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "part",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "cantaré": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "cantarás": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 2sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "cantará": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "cantaremos": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "cantarán": [
+      {
+        "base": "cantar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "miro": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "miras": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 2sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "mira": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "miramos": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      },
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "miran": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "miré": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "miraste": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 2sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "miró": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "miraron": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "mirando": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "A",
+        "rasgo": "ger",
+        "firmas": [
+          [
+            "+A",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "mirado": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "part",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "miraré": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "mirarás": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 2sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "mirará": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "miraremos": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "mirarán": [
+      {
+        "base": "mirar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "caminas": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 2sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "camina": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "caminamos": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      },
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "caminan": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "caminé": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "caminaste": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 2sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "caminó": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "caminaron": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "caminando": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "A",
+        "rasgo": "ger",
+        "firmas": [
+          [
+            "+A",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "caminado": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "part",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "caminaré": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "caminarás": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 2sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "caminará": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "caminaremos": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "caminarán": [
+      {
+        "base": "caminar",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "como": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "comes": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 2sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "come": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "comemos": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "comen": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "comí": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "comiste": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 2sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "comió": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "comimos": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "comieron": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "comiendo": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "A",
+        "rasgo": "ger",
+        "firmas": [
+          [
+            "+A",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "comido": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "part",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "comeré": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "comerás": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 2sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "comerá": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "comeremos": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "comerán": [
+      {
+        "base": "comer",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "bebo": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "bebes": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 2sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "bebe": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "bebemos": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "beben": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "bebí": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "bebiste": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 2sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "bebió": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "bebimos": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "bebieron": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "bebiendo": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "A",
+        "rasgo": "ger",
+        "firmas": [
+          [
+            "+A",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "bebido": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "part",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "beberé": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "beberás": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 2sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "beberá": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "beberemos": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "beberán": [
+      {
+        "base": "beber",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "aprendo": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "aprendes": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 2sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "aprende": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "aprendemos": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "aprenden": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "aprendí": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "aprendiste": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 2sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "aprendió": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "aprendimos": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "aprendieron": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "aprendiendo": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "A",
+        "rasgo": "ger",
+        "firmas": [
+          [
+            "+A",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "aprendido": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "part",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "aprenderé": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "aprenderás": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 2sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "aprenderá": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "aprenderemos": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "aprenderán": [
+      {
+        "base": "aprender",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "vivo": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "vives": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 2sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "vive": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "vivimos": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      },
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "viven": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "viví": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "viviste": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 2sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "vivió": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "vivieron": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "viviendo": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "A",
+        "rasgo": "ger",
+        "firmas": [
+          [
+            "+A",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "vivido": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "part",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "viviré": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "vivirás": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 2sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "vivirá": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "viviremos": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "vivirán": [
+      {
+        "base": "vivir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "escribo": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "escribes": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 2sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "escribe": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "escribimos": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      },
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "escriben": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "escribí": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "escribiste": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 2sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "escribió": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "escribieron": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "escribiendo": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "A",
+        "rasgo": "ger",
+        "firmas": [
+          [
+            "+A",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "escribido": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "part",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "escribiré": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "escribirás": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 2sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "escribirá": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "escribiremos": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "escribirán": [
+      {
+        "base": "escribir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "parto": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "partes": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 2sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "parte": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3sg",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "partimos": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 1pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      },
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "parten": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "-",
+        "rasgo": "pres 3pl",
+        "firmas": [
+          [
+            "?",
+            "la asigna la experiencia"
+          ]
+        ]
+      }
+    ],
+    "partí": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 1sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "partiste": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 2sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "partió": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3sg",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "partieron": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "pret 3pl",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "partiendo": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "A",
+        "rasgo": "ger",
+        "firmas": [
+          [
+            "+A",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "partido": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "M",
+        "rasgo": "part",
+        "firmas": [
+          [
+            "+M",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "partiré": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "partirás": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 2sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "partirá": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "partiremos": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "partirán": [
+      {
+        "base": "partir",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "puedoé": [
+      {
+        "base": "puedo",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "puedoás": [
+      {
+        "base": "puedo",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 2sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "puedoá": [
+      {
+        "base": "puedo",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "puedoemos": [
+      {
+        "base": "puedo",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "puedoán": [
+      {
+        "base": "puedo",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "quieroé": [
+      {
+        "base": "quiero",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "quieroás": [
+      {
+        "base": "quiero",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 2sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "quieroá": [
+      {
+        "base": "quiero",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3sg",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "quieroemos": [
+      {
+        "base": "quiero",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 1pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ],
+    "quieroán": [
+      {
+        "base": "quiero",
+        "cat": "V",
+        "gen": "*",
+        "num": "*",
+        "via": "MORF",
+        "efecto": "E",
+        "rasgo": "fut 3pl",
+        "firmas": [
+          [
+            "+E",
+            "MORF: efecto Δ"
+          ]
+        ]
+      }
+    ]
+  },
+  "sint": [
+    {
+      "id": "S1",
+      "pattern": [
+        "PRON",
+        "V"
+      ],
+      "name": "sujeto pronominal y verbo",
+      "examples": [
+        "yo hablo",
+        "ella vive"
+      ]
+    },
+    {
+      "id": "S2",
+      "pattern": [
+        "ART",
+        "N",
+        "V"
+      ],
+      "name": "bloque nominal y verbo",
+      "examples": [
+        "el niño come",
+        "la niña canta"
+      ]
+    },
+    {
+      "id": "S3",
+      "pattern": [
+        "ART",
+        "N",
+        "ADJ"
+      ],
+      "name": "adjetivo después del nombre",
+      "examples": [
+        "la casa grande",
+        "el libro nuevo"
+      ]
+    },
+    {
+      "id": "S4",
+      "pattern": [
+        "ART",
+        "ADJ",
+        "N"
+      ],
+      "name": "adjetivo antes del nombre",
+      "examples": [
+        "la pequeña casa",
+        "el nuevo libro"
+      ]
+    },
+    {
+      "id": "S5",
+      "pattern": [
+        "PREP",
+        "ART",
+        "N"
+      ],
+      "name": "bloque preposicional",
+      "examples": [
+        "en la casa",
+        "con el amigo"
+      ]
+    },
+    {
+      "id": "S6",
+      "pattern": [
+        "V",
+        "ADV"
+      ],
+      "name": "verbo y modo",
+      "examples": [
+        "canto bien",
+        "habla rápidamente"
+      ]
+    },
+    {
+      "id": "S7",
+      "pattern": [
+        "NEG",
+        "V"
+      ],
+      "name": "negación antes del verbo",
+      "examples": [
+        "no como",
+        "no vivo"
+      ]
+    },
+    {
+      "id": "S8",
+      "pattern": [
+        "V",
+        "ART",
+        "N"
+      ],
+      "name": "verbo y objeto",
+      "examples": [
+        "como el pan",
+        "escribo un libro"
+      ]
+    },
+    {
+      "id": "S9",
+      "pattern": [
+        "V",
+        "PREP",
+        "ART",
+        "N"
+      ],
+      "name": "verbo y complemento",
+      "examples": [
+        "vivo en la ciudad",
+        "canta con el amigo"
+      ]
+    },
+    {
+      "id": "S10",
+      "pattern": [
+        "INT",
+        "V"
+      ],
+      "name": "pregunta",
+      "examples": [
+        "¿qué bebes?",
+        "¿quién habla?"
+      ]
+    },
+    {
+      "id": "S11",
+      "pattern": [
+        "N",
+        "CONJ",
+        "N"
+      ],
+      "name": "coordinación",
+      "examples": [
+        "pan y agua",
+        "casa y mesa"
+      ]
+    },
+    {
+      "id": "S12",
+      "pattern": [
+        "POS",
+        "N"
+      ],
+      "name": "posesivo y nombre",
+      "examples": [
+        "mi casa",
+        "tu libro"
+      ]
+    },
+    {
+      "id": "S13",
+      "pattern": [
+        "DEM",
+        "N"
+      ],
+      "name": "demostrativo y nombre",
+      "examples": [
+        "esta casa",
+        "ese libro"
+      ]
+    },
+    {
+      "id": "S14",
+      "pattern": [
+        "PRON",
+        "V",
+        "ADJ"
+      ],
+      "name": "atribución con ser o estar",
+      "examples": [
+        "ella es feliz",
+        "yo estoy triste"
+      ]
+    },
+    {
+      "id": "S16",
+      "pattern": [
+        "PREP",
+        "N"
+      ],
+      "name": "preposición sin artículo",
+      "examples": [
+        "en silencio",
+        "con amigo"
+      ]
+    },
+    {
+      "id": "S17",
+      "pattern": [
+        "N",
+        "PREP",
+        "N"
+      ],
+      "name": "nombre que complementa a otro",
+      "examples": [
+        "voz de niño",
+        "pan de agua"
+      ]
+    },
+    {
+      "id": "S18",
+      "pattern": [
+        "V",
+        "V"
+      ],
+      "name": "verbo conjugado y verbo en infinitivo",
+      "examples": [
+        "quiero hablar",
+        "puedo cantar"
+      ]
+    },
+    {
+      "id": "S19",
+      "pattern": [
+        "CONJ",
+        "ART",
+        "N",
+        "V"
+      ],
+      "name": "subordinada con que",
+      "examples": [
+        "que el niño canta",
+        "que la niña come"
+      ]
+    },
+    {
+      "id": "S15",
+      "pattern": [
+        "ART",
+        "N",
+        "V",
+        "ADJ"
+      ],
+      "name": "atribución con bloque nominal",
+      "examples": [
+        "la casa es grande",
+        "el niño está feliz"
+      ]
+    }
+  ],
+  "conc": [
+    {
+      "id": "C1",
+      "rule": "determinante, nombre y adjetivo concuerdan en género y número",
+      "examples": [
+        "la niña pequeña",
+        "los libros nuevos",
+        "esta casa"
+      ],
+      "counterexamples": [
+        "el niña",
+        "*la casa pequeño",
+        "*los libro"
+      ]
+    }
+  ],
+  "uso": [
+    {
+      "id": "U1",
+      "situation": "identidad o estado",
+      "rule": "ser nombra lo que se es; estar, cómo se está",
+      "examples": [
+        "soy feliz",
+        "estoy triste"
+      ],
+      "counterexamples": [
+        "estoy un niño"
+      ]
+    },
+    {
+      "id": "U2",
+      "situation": "trato",
+      "rule": "tú es cercano; usted es respetuoso y usa la tercera persona",
+      "examples": [
+        "¿cómo estás?",
+        "¿cómo está?"
+      ],
+      "counterexamples": [
+        "usted estás"
+      ]
+    },
+    {
+      "id": "U3",
+      "situation": "causa o destino",
+      "rule": "por da la causa; para da el destino",
+      "examples": [
+        "canto por el amigo",
+        "canto para el amigo"
+      ],
+      "counterexamples": [
+        "canto por para el amigo"
+      ]
+    },
+    {
+      "id": "U4",
+      "situation": "sujeto omitido",
+      "rule": "el verbo marca la persona, el pronombre sujeto sobra",
+      "examples": [
+        "hablo",
+        "vivimos"
+      ],
+      "counterexamples": [
+        "yo hablas"
+      ]
+    },
+    {
+      "id": "U5",
+      "situation": "pregunta",
+      "rule": "los signos abren y cierran la pregunta",
+      "examples": [
+        "¿qué bebes?"
+      ],
+      "counterexamples": [
+        "qué bebes"
+      ]
+    },
+    {
+      "id": "U6",
+      "situation": "negación",
+      "rule": "no va antes del verbo",
+      "examples": [
+        "no canto",
+        "nunca canto"
+      ],
+      "counterexamples": [
+        "canto no"
+      ]
+    },
+    {
+      "id": "U7",
+      "situation": "orden libre",
+      "rule": "el sujeto puede ir después del verbo",
+      "examples": [
+        "canta la niña",
+        "vive el amigo"
+      ],
+      "counterexamples": [
+        "la canta niña"
+      ]
+    },
+    {
+      "id": "U8",
+      "situation": "saludo y cierre",
+      "rule": "el saludo cambia con la hora",
+      "examples": [
+        "buenos días",
+        "buenas tardes",
+        "hasta luego"
+      ],
+      "counterexamples": [
+        "buenos tardes"
+      ]
+    }
+  ],
+  "rosetta": [
+    {
+      "firma": "Ξ",
+      "category": "pausa y puntuación",
+      "example": ".",
+      "ref": "semilla_delta.Semilla.firma"
+    },
+    {
+      "firma": "Ξ{S}",
+      "category": "artículo (agente)",
+      "example": "el",
+      "ref": "semilla_delta.Semilla.firma"
+    },
+    {
+      "firma": "Ξ{R}",
+      "category": "pronombre personal",
+      "example": "yo",
+      "ref": "semilla_delta.Semilla.firma"
+    },
+    {
+      "firma": "Ξ{R M}",
+      "category": "posesivo",
+      "example": "mi",
+      "ref": "semilla_delta.Semilla.firma"
+    },
+    {
+      "firma": "Ξ{F}",
+      "category": "demostrativo",
+      "example": "este",
+      "ref": "semilla_delta.Semilla.firma"
+    },
+    {
+      "firma": "Ξ{T Ω}",
+      "category": "interrogativo",
+      "example": "qué",
+      "ref": "semilla_delta.Semilla.firma"
+    },
+    {
+      "firma": "Ξ{∇}",
+      "category": "preposición",
+      "example": "en",
+      "ref": "semilla_delta.Semilla.firma"
+    },
+    {
+      "firma": "Ξ{R T}",
+      "category": "conjunción",
+      "example": "y",
+      "ref": "semilla_delta.Semilla.firma"
+    },
+    {
+      "firma": "Ξ{A F}",
+      "category": "adverbio de modo",
+      "example": "rápidamente",
+      "ref": "madre_patrones.generar_formas"
+    },
+    {
+      "firma": "Ξ{Ξ}",
+      "category": "verbo copulativo",
+      "example": "soy",
+      "ref": "semilla_delta.Semilla.firma"
+    },
+    {
+      "firma": "+M",
+      "category": "pretérito y participio",
+      "example": "hablé",
+      "ref": "madre_patrones.generar_formas"
+    },
+    {
+      "firma": "+E",
+      "category": "futuro",
+      "example": "hablaré",
+      "ref": "madre_patrones.generar_formas"
+    },
+    {
+      "firma": "patrón",
+      "category": "sintaxis de la frase",
+      "example": "el niño come",
+      "ref": "madre_patrones.verificar_sint"
+    },
+    {
+      "firma": "concordancia",
+      "category": "género y número",
+      "example": "la casa pequeña",
+      "ref": "madre_patrones.verificar_conc"
+    },
+    {
+      "firma": "confianza",
+      "category": "regla con aciertos y fallos",
+      "example": "REGLA 1a",
+      "ref": "semilla_delta.Semilla.ingest"
+    },
+    {
+      "firma": "predicción",
+      "category": "siguiente palabra",
+      "example": "el campo",
+      "ref": "semilla_delta.Semilla.prob"
+    }
+  ],
+  "reglas": [
+    {
+      "id": "1c",
+      "prev": [
+        "con",
+        "sin"
+      ],
+      "next": "*",
+      "firma": "Ξ{A F}",
+      "rol": "modo",
+      "ok": 0,
+      "fail": 0,
+      "texto": "«con/sin» introduce modo o cualidad"
+    },
+    {
+      "id": "1b",
+      "prev": [
+        "preposicion"
+      ],
+      "next": "*",
+      "firma": "Ξ{F}",
+      "rol": "término",
+      "ok": 0,
+      "fail": 0,
+      "texto": "sigue a una preposición: término o destino"
+    },
+    {
+      "id": "1a",
+      "prev": [
+        "*"
+      ],
+      "next": "verbo",
+      "firma": "Ξ{S}",
+      "rol": "agente",
+      "ok": 0,
+      "fail": 0,
+      "texto": "antecede al verbo conjugado: agente o sujeto"
+    },
+    {
+      "id": "2a",
+      "prev": [
+        "articulo"
+      ],
+      "next": "*",
+      "firma": "Ξ{S}",
+      "rol": "núcleo",
+      "ok": 0,
+      "fail": 0,
+      "texto": "sigue a un artículo: núcleo nominal"
+    }
+  ],
+  "ritmo": {
+    "codex": {
+      "id": "Δ",
+      "label": "flujo general",
+      "sequence": [
+        "P",
+        "E",
+        "P",
+        "C",
+        "P",
+        "E",
+        "P",
+        "C",
+        "P",
+        "E",
+        "P"
+      ],
+      "note": "los cantos como unidad (P pausa · E expansión · C contracción)"
+    },
+    "mentes": [
+      {
+        "id": "R",
+        "polarity": "receptiva-dinámica",
+        "role": "contenedor",
+        "functionDesc": "recibe, abre la superposición y la colapsa"
+      },
+      {
+        "id": "A",
+        "polarity": "activa-estática",
+        "role": "nodo contenido",
+        "functionDesc": "guarda lo colapsado; se expande hasta la metaestabilidad"
+      }
+    ],
+    "ciclos": [
+      {
+        "id": "H1",
+        "contrae": "el polo estático anidado se contrae",
+        "expande": "el contenedor se expande"
+      },
+      {
+        "id": "H2",
+        "contrae": "el contenedor se contrae y se guarda en A",
+        "expande": "el nodo contenido se expande hasta la metaestabilidad; reinicia"
+      }
+    ],
+    "pasos": [
+      {
+        "id": "e1",
+        "verb": "emitir",
+        "mind": "A",
+        "contrae": "—",
+        "expande": "nodo (afirma hacia afuera)",
+        "status": "propuesto"
+      },
+      {
+        "id": "e2",
+        "verb": "fijar",
+        "mind": "A",
+        "contrae": "polo estático anidado",
+        "expande": "—",
+        "status": "propuesto"
+      },
+      {
+        "id": "e3",
+        "verb": "explorar",
+        "mind": "R",
+        "contrae": "—",
+        "expande": "contenedor (preguntas: superposición abierta)",
+        "status": "propuesto"
+      },
+      {
+        "id": "e4",
+        "verb": "colapsar y guardar",
+        "mind": "R→A",
+        "contrae": "contenedor (silencio)",
+        "expande": "—  (lo colapsado se guarda en A)",
+        "status": "propuesto"
+      },
+      {
+        "id": "eG",
+        "verb": "sintetizar",
+        "mind": "A",
+        "contrae": "—",
+        "expande": "nodo contenido hasta la metaestabilidad",
+        "status": "propuesto"
+      }
+    ],
+    "cantos": [
+      {
+        "id": "I",
+        "phase": "P",
+        "info": "ciclos=2 | modos: 12345 | 12345 | cierra en eG,eG"
+      },
+      {
+        "id": "II",
+        "phase": "E",
+        "info": "ciclos=2 | modos: 12345 | 12345 | cierra en eG,eG"
+      },
+      {
+        "id": "III",
+        "phase": "P",
+        "info": "ciclos=1 | modos: 12345 | cierra en eG"
+      },
+      {
+        "id": "IV",
+        "phase": "C",
+        "info": "ciclos=1 | modos: 12345 | cierra en eG"
+      },
+      {
+        "id": "V",
+        "phase": "P",
+        "info": "ciclos=0 | modos: — | sin ciclo interno"
+      },
+      {
+        "id": "VI",
+        "phase": "E",
+        "info": "ciclos=2 | modos: 12345 | 12345 | cierra en eG,eG"
+      },
+      {
+        "id": "VII",
+        "phase": "P",
+        "info": "ciclos=0 | modos: — | sin ciclo interno"
+      },
+      {
+        "id": "VIII",
+        "phase": "C",
+        "info": "ciclos=1 | modos: 1234 | cierra en e4"
+      },
+      {
+        "id": "IX",
+        "phase": "P",
+        "info": "ciclos=1 | modos: 1234 | cierra en e4"
+      },
+      {
+        "id": "X",
+        "phase": "E",
+        "info": "ciclos=1 | modos: 1234 | cierra en e4"
+      },
+      {
+        "id": "XI",
+        "phase": "P",
+        "info": "ciclos=0 | modos: — | sin ciclo interno"
+      }
+    ]
+  }
+}
