@@ -33,6 +33,40 @@ export type Database = {
         }
         Relationships: []
       }
+      reflect_memory_sources: {
+        Row: {
+          created_at: string
+          id: string
+          kind: string
+          source_text: string
+          storage_path: string | null
+          summary: string
+          title: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          kind: string
+          source_text: string
+          storage_path?: string | null
+          summary?: string
+          title: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          kind?: string
+          source_text?: string
+          storage_path?: string | null
+          summary?: string
+          title?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       reflect_workspace_files: {
         Row: {
           content: string

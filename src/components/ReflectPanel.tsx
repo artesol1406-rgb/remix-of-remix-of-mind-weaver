@@ -6,6 +6,9 @@ import { loadLabSession, saveLabSession, clearLabSession } from "@/lib/lab-sessi
 import { type VoiceMode } from "@/lib/amalgam/prompts";
 import { useLabAuth } from "@/lib/lab-auth";
 import { LabAccount } from "@/components/LabAccount";
+import { MemoryLibrary } from "@/components/MemoryLibrary";
+import { useMemoryCrystals } from "@/hooks/use-memory-crystals";
+import { memorySnapshot, needsCrystal } from "@/lib/memory-crystals";
 
 import { downloadReportPdf } from "@/lib/pdf-export";
 import { useLang, langName } from "@/lib/i18n";
@@ -318,6 +321,8 @@ export function ReflectPanel() {
   const [syncState, setSyncState] = useState<"off" | "loading" | "saving" | "saved" | "error">("off");
   const { user } = useLabAuth();
   const userId = user?.id;
+  const memoryEngine = useMemoryCrystals(userId);
+  const [crystallizedCount, setCrystallizedCount] = useState(0);
   const seededRef = useRef<boolean>(false);
   const firstBootRef = useRef<boolean>(false);
   const endRef = useRef<HTMLDivElement | null>(null);
@@ -358,6 +363,7 @@ export function ReflectPanel() {
           setMessages(p.messages);
           setJournal(p.journal);
           setMemory(p.memory);
+          setCrystallizedCount(p.crystallizedCount ?? 0);
           setBeats(p.beats);
           setSelfTalk(p.selfTalk);
           setMemoryHistory(p.memoryHistory);
@@ -397,6 +403,7 @@ export function ReflectPanel() {
             genome,
             fsLog,
             seeded: seededRef.current,
+            crystallizedCount,
           },
         });
         setSyncState("saved");
@@ -406,7 +413,7 @@ export function ReflectPanel() {
     }, 1500);
     return () => clearTimeout(handle);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [hydrated, userId, cloudReady, messages, journal, memory, beats, selfTalk, memoryHistory, nextBeatIn, voiceMode, genome, fsLog]);
+  }, [hydrated, userId, cloudReady, messages, journal, memory, beats, selfTalk, memoryHistory, nextBeatIn, voiceMode, genome, fsLog, crystallizedCount]);
 
 
   useEffect(() => { if (hydrated) saveLS(LS_MSGS, messages); }, [messages, hydrated]);
@@ -444,6 +451,7 @@ export function ReflectPanel() {
 
   // Core call — used by both user sends and idle-beat ticks.
   const runReflect = useCallback(async (opts: { userText?: string; idle?: boolean }) => {
+    if (memoryEngine.busy) return;
     const { userText, idle = false } = opts;
     const nowIso = new Date().toISOString();
 
@@ -457,7 +465,7 @@ export function ReflectPanel() {
     if (older.length > 0) {
       preamble.push({
         role: "user",
-        content: `[compressed · ${older.length} prior exchanges elided for Δ-economy — consult your own memory/journal for the distilled state]`,
+        content: crystallizedCount > 0 ? `[${crystallizedCount} intercambios antiguos cristalizados en el nodo de memoria. Consulta ese cristal; conserva los últimos intercambios como contexto vivo.]` : `[${older.length} intercambios anteriores fuera de la ventana; aún NO están cristalizados. No afirmes recordarlos sin consultar la memoria.]`,
       });
     }
     const wireRecent = recent.map(m => ({
@@ -483,17 +491,29 @@ export function ReflectPanel() {
     setErr(null);
 
     try {
+      let activeMemory = memory;
+      let activeJournal = journal;
+      let activeSelfTalk = selfTalk;
+      let activeHistory = memoryHistory;
+      if (userId && cloudReady && needsCrystal(outgoing.length, crystallizedCount, memory.length + journal.length + selfTalk.length + memoryHistory.length)) {
+        const result = await memoryEngine.archive({ title: `Cristal de contexto · ${nowIso}`, kind: "crystal",
+          source: memorySnapshot({ messages: older.slice(crystallizedCount), memory, journal, selfTalk, memoryHistory }) });
+        activeMemory = result.summary; activeJournal = ""; activeSelfTalk = ""; activeHistory = "";
+        setMemory(result.summary); setJournal(""); setSelfTalk(""); setMemoryHistory("");
+        setCrystallizedCount(older.length);
+        if (preamble[0]) preamble[0].content = `[${older.length} intercambios anteriores cristalizados en el nodo de memoria; originales conservados en la biblioteca.]`;
+      }
       const tz = typeof Intl !== "undefined" ? Intl.DateTimeFormat().resolvedOptions().timeZone : undefined;
       const r = await fn({ data: {
         messages: wireMessages,
         lang: langName(lang),
         nowIso,
         tz,
-        journal,
-        memory,
+        journal: activeJournal,
+        memory: activeMemory,
         beatsLog: beatsToText(beats),
-        selfTalk: selfTalk.slice(-MAX_SELFTALK_CHARS),
-        memoryHistory: memoryHistory.slice(-MAX_MEMHIST_CHARS),
+        selfTalk: activeSelfTalk.slice(-MAX_SELFTALK_CHARS),
+        memoryHistory: activeHistory.slice(-MAX_MEMHIST_CHARS),
         isIdleBeat: idle,
         entropy: readEntropy(),
         seedCorpus,
@@ -666,7 +686,7 @@ export function ReflectPanel() {
     } finally {
       if (idle) setIdleTicking(false); else setLoading(false);
     }
-  }, [fn, lang, messages, journal, memory, beats, selfTalk, memoryHistory, nextBeatIn, voiceMode, t, genome, fsTree, fsLog, fsListFn, fsReadFn, fsWriteFn, fsDeleteFn, refreshFsTree]);
+  }, [fn, lang, messages, journal, memory, beats, selfTalk, memoryHistory, nextBeatIn, voiceMode, t, genome, fsTree, fsLog, fsListFn, fsReadFn, fsWriteFn, fsDeleteFn, refreshFsTree, userId, cloudReady, crystallizedCount, memoryEngine.busy, memoryEngine.archive]);
 
   // First-contact auto-boot: empty field → the AI wakes on its own before any human input.
   useEffect(() => {
@@ -688,18 +708,18 @@ export function ReflectPanel() {
     let intervalMs = parseIntervalMs(nextBeatIn);
     if (!intervalMs) intervalMs = parseIntervalMs(genome.autonomousDefault) ?? 45_000;
     intervalMs = Math.max(genome.autonomousMinMs, Math.min(genome.autonomousMaxMs, intervalMs));
-    if (loading || idleTicking) return;
+    if (loading || idleTicking || memoryEngine.busy) return;
     idleTimerRef.current = setTimeout(() => {
       runReflect({ idle: true });
     }, intervalMs);
     return () => {
       if (idleTimerRef.current) { clearTimeout(idleTimerRef.current); idleTimerRef.current = null; }
     };
-  }, [nextBeatIn, hydrated, loading, idleTicking, messages, runReflect, genome.autonomyEnabled, genome.autonomousDefault, genome.autonomousMinMs, genome.autonomousMaxMs]);
+  }, [nextBeatIn, hydrated, loading, idleTicking, messages, runReflect, genome.autonomyEnabled, genome.autonomousDefault, genome.autonomousMinMs, genome.autonomousMaxMs, memoryEngine.busy]);
 
   const send = async () => {
     const text = input.trim();
-    if (!text || loading) return;
+    if (!text || loading || idleTicking || memoryEngine.busy) return;
     setInput("");
     await runReflect({ userText: text });
   };
@@ -707,6 +727,7 @@ export function ReflectPanel() {
   const clearAll = () => {
     if (!confirm(t("Clear conversation and ALL of the interpreter's inner state (memory, journal, beats, self-talk)? This cannot be undone.", "¿Borrar la conversación y TODO el estado interno del intérprete (memoria, diario, beats, monólogo)? No se puede deshacer."))) return;
     setMessages([]); setJournal(""); setMemory(""); setBeats([]); setSelfTalk(""); setMemoryHistory("");
+    setCrystallizedCount(0);
     setNextBeatIn("on_next_message");
     seededRef.current = false;
     firstBootRef.current = false;
@@ -731,6 +752,16 @@ export function ReflectPanel() {
   return (
     <div className="max-w-3xl mx-auto">
       <LabAccount />
+      <MemoryLibrary userId={userId} engine={memoryEngine} disabled={loading || idleTicking || (!!userId && !cloudReady)}
+        snapshot={() => [memorySnapshot({ messages, memory, journal, selfTalk, memoryHistory }),
+          `BEATS\n${JSON.stringify(beats)}`, `GENOMA\n${JSON.stringify(genome)}`,
+          ...[LS_INNER, LS_OVERMIND, LS_MGM].map(key => `${key}\n${window.localStorage.getItem(key) ?? ""}`),
+        ].join("\n\n")}
+        onIntegrated={summary => setMemory(previous => [previous, summary].filter(Boolean).join("\n\n"))}
+        onCrystallized={summary => {
+          setMemory(summary); setJournal(""); setSelfTalk(""); setMemoryHistory("");
+          setCrystallizedCount(Math.max(0, messages.length - WINDOW_MSGS));
+        }} />
       {userId && (
         <p className="text-center text-[10px] uppercase tracking-[0.25em] text-muted/60 font-mono mb-3">
           {syncState === "loading" && t("loading private session…", "cargando sesión privada…")}

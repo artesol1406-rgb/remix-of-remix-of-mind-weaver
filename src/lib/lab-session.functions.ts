@@ -35,6 +35,7 @@ export interface LabSessionPayload {
     detail: string;
   }>;
   seeded: boolean;
+  crystallizedCount?: number;
 }
 
 // The portable session ceiling is 4 MB; keep a margin below it.
@@ -82,6 +83,7 @@ const PayloadSchema = z.object({
   genome: z.unknown(),
   fsLog: z.array(FsLogSchema).max(200),
   seeded: z.boolean(),
+  crystallizedCount: z.number().int().min(0).default(0),
 }).transform((v) => ({ ...v, genome: v.genome as Json }));
 
 export const loadLabSession = createServerFn({ method: "POST" })
