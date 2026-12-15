@@ -2,7 +2,10 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useServerFn } from "@tanstack/react-start";
 import { reflect } from "@/lib/amalgam/amalgam.functions";
 import { fsList, fsRead, fsWrite, fsDelete } from "@/lib/self-fs.functions";
+import { loadLabSession, saveLabSession, clearLabSession } from "@/lib/lab-session.functions";
 import { type VoiceMode } from "@/lib/amalgam/prompts";
+import { useLabAuth } from "@/lib/lab-auth";
+import { LabAccount } from "@/components/LabAccount";
 
 import { downloadReportPdf } from "@/lib/pdf-export";
 import { useLang, langName } from "@/lib/i18n";
@@ -287,6 +290,9 @@ export function ReflectPanel() {
   const fsReadFn = useServerFn(fsRead);
   const fsWriteFn = useServerFn(fsWrite);
   const fsDeleteFn = useServerFn(fsDelete);
+  const loadLabFn = useServerFn(loadLabSession);
+  const saveLabFn = useServerFn(saveLabSession);
+  const clearLabFn = useServerFn(clearLabSession);
   const { lang, t } = useLang();
   const [messages, setMessages] = useState<Msg[]>([]);
   const [journal, setJournal] = useState("");
@@ -308,6 +314,10 @@ export function ReflectPanel() {
   const [hydrated, setHydrated] = useState(false);
   const [copiedIdx, setCopiedIdx] = useState<number | null>(null);
   const [voiceMode, setVoiceMode] = useState<VoiceMode>("auto");
+  const [cloudReady, setCloudReady] = useState(false);
+  const [syncState, setSyncState] = useState<"off" | "loading" | "saving" | "saved" | "error">("off");
+  const { user } = useLabAuth();
+  const userId = user?.id;
   const seededRef = useRef<boolean>(false);
   const firstBootRef = useRef<boolean>(false);
   const endRef = useRef<HTMLDivElement | null>(null);
@@ -330,6 +340,73 @@ export function ReflectPanel() {
     seededRef.current = loadLS<boolean>(LS_SEEDED, false);
     setHydrated(true);
   }, []);
+
+  // Pull the private session from the cloud once, when a signed-in user is known.
+  // The cloud copy wins when it holds anything; an empty cloud row leaves the
+  // local state in place so it can be pushed up on the first save.
+  useEffect(() => {
+    if (!hydrated) return;
+    if (!userId) { setCloudReady(false); setSyncState("off"); return; }
+    let cancelled = false;
+    setSyncState("loading");
+    (async () => {
+      try {
+        const remote = await loadLabFn();
+        if (cancelled) return;
+        const p = remote.payload;
+        if (p && (p.messages.length > 0 || p.journal || p.memory || p.beats.length > 0)) {
+          setMessages(p.messages);
+          setJournal(p.journal);
+          setMemory(p.memory);
+          setBeats(p.beats);
+          setSelfTalk(p.selfTalk);
+          setMemoryHistory(p.memoryHistory);
+          setNextBeatIn(p.nextBeatIn);
+          setVoiceMode(p.voiceMode as VoiceMode);
+          setGenome({ ...defaultGenome(), ...(p.genome as unknown as Partial<SelfGenome>) });
+          setFsLog(p.fsLog);
+          seededRef.current = p.seeded;
+          saveLS(LS_SEEDED, p.seeded);
+        }
+        setCloudReady(true);
+      } catch {
+        if (!cancelled) setSyncState("error");
+      }
+    })();
+    return () => { cancelled = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [hydrated, userId]);
+
+  // Debounced private save. Runs only after the cloud copy has been read, so a
+  // stale local state can never overwrite a newer session.
+  useEffect(() => {
+    if (!hydrated || !userId || !cloudReady) return;
+    setSyncState("saving");
+    const handle = setTimeout(async () => {
+      try {
+        await saveLabFn({
+          data: {
+            messages,
+            journal,
+            memory,
+            beats,
+            selfTalk,
+            memoryHistory,
+            nextBeatIn,
+            voiceMode,
+            genome,
+            fsLog,
+            seeded: seededRef.current,
+          },
+        });
+        setSyncState("saved");
+      } catch {
+        setSyncState("error");
+      }
+    }, 1500);
+    return () => clearTimeout(handle);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [hydrated, userId, cloudReady, messages, journal, memory, beats, selfTalk, memoryHistory, nextBeatIn, voiceMode, genome, fsLog]);
 
 
   useEffect(() => { if (hydrated) saveLS(LS_MSGS, messages); }, [messages, hydrated]);
@@ -634,6 +711,10 @@ export function ReflectPanel() {
     seededRef.current = false;
     firstBootRef.current = false;
     saveLS(LS_SEEDED, false);
+    if (userId) {
+      setCloudReady(false);
+      void clearLabFn().catch(() => { setSyncState("error"); });
+    }
   };
 
   const copyMsg = async (idx: number, text: string) => {
@@ -649,6 +730,15 @@ export function ReflectPanel() {
 
   return (
     <div className="max-w-3xl mx-auto">
+      <LabAccount />
+      {userId && (
+        <p className="text-center text-[10px] uppercase tracking-[0.25em] text-muted/60 font-mono mb-3">
+          {syncState === "loading" && t("loading private session…", "cargando sesión privada…")}
+          {syncState === "saving" && t("saving…", "guardando…")}
+          {syncState === "saved" && t("session saved privately", "sesión guardada en privado")}
+          {syncState === "error" && t("could not sync — changes stay in this browser", "no se pudo sincronizar — los cambios quedan en este navegador")}
+        </p>
+      )}
       <p className="text-center text-sm text-muted mb-4 max-w-md mx-auto">
         {t("Describe a situation, a tension, a state. The interpreter reads its structure and responds from the geometry — not from advice.",
            "Describe una situación, una tensión, un estado. El intérprete lee su estructura y responde desde la geometría — no desde el consejo.")}
